@@ -1,0 +1,221 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  background-image: url(./images/valorant_arka_plan.jpg);
+  background-size: auto;
+}
+
+/* * Header */
+
+.header {
+  width: 80%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+.header .logo a {
+  font-size: 35px;
+  letter-spacing: 2px;
+  color: gold;
+  font-weight: bold;
+  font-style: oblique;
+  text-shadow: 1px 1px 2px gold, 0 0 25px gold, 0 0 5px gold;
+}
+
+.header .forum {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.header .forum a {
+  font-size: 25px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: rgb(151, 52, 173);
+  padding: 5px;
+  transition: all 0.4s ease;
+}
+
+.header .forum a:hover {
+  background-color: violet;
+  border-radius: 10px;
+  color: blue;
+}
+
+/* * Başlık */
+
+.baslik h1 {
+  width: min-content;
+  color: rgb(10, 150, 255);
+  font-size: 100px;
+  font-weight: bolder;
+  text-shadow: 1px 1px 2px gold, 0 0 25px gold, 0 0 5px gold;
+  text-align: center;
+  margin: 200px auto;
+  padding: 20px;
+  letter-spacing: 5px;
+  background-color: rgba(151, 48, 184, 0.03);
+  border-radius: 30px;
+}
+
+/* * Whatsapp */
+
+.support img {
+  width: 70px;
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  border-radius: 50px;
+}
+.support img:hover {
+  cursor: pointer;
+}
+
+/* * Main */
+
+.main {
+  margin-top: 250px auto;
+}
+
+/* ! Main-info1 */
+
+.main-info1 {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border: 0px solid black;
+  border-radius: 10px;
+  background-color: rgba(82, 39, 190, 0.2);
+}
+
+.main-info1 img {
+  width: 500px;
+}
+
+.main-info1 .desciption {
+  display: flex;
+  flex-direction: column;
+  gap: 85px;
+}
+
+.main-info1 .desciption h2 {
+  font-size: 100px;
+  font-style: oblique;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  font-weight: bolder;
+  letter-spacing: -0.7rem;
+}
+
+.main-info1 .desciption p {
+  font-size: 30px;
+  font-weight: 500;
+  color: white;
+  text-align: center;
+  letter-spacing: 2px;
+  word-spacing: 2px;
+  margin-bottom: 200px;
+  margin-right: 200px;
+}
+
+/* ! main-info2 */
+
+.main-info2 {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  border: 0px solid black;
+  border-radius: 10px;
+  background-color: rgba(82, 39, 190, 0.2);
+}
+
+.main-info2 img {
+  width: 500px;
+}
+
+.main-info2 .desciption2 {
+  display: flex;
+  flex-direction: column;
+  gap: 85px;
+}
+
+.main-info2 .desciption2 h2 {
+  display: flex;
+  flex-direction: row-reverse;
+  font-size: 100px;
+  font-style: oblique;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  font-weight: bolder;
+  letter-spacing: -0.7rem;
+}
+
+.main-info2 .desciption2 p {
+  font-size: 30px;
+  font-weight: 500;
+  color: white;
+  text-align: center;
+  letter-spacing: 2px;
+  word-spacing: 2px;
+  margin-bottom: 200px;
+  margin-left: 200px;
+}
+
+/* ! Main info3 */
+
+.main-info3 {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border: 0px solid black;
+  border-radius: 10px;
+  background-color: rgba(82, 39, 190, 0.2);
+}
+
+.main-info3 img {
+  width: 500px;
+}
+
+.main-info3 .desciption3 {
+  display: flex;
+  flex-direction: column;
+  gap: 85px;
+}
+
+.main-info3 .desciption3 h2 {
+  font-size: 100px;
+  font-style: oblique;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  font-weight: bolder;
+  letter-spacing: -0.7rem;
+}
+
+.main-info3 .desciption3 p {
+  font-size: 30px;
+  font-weight: 500;
+  color: white;
+  text-align: center;
+  letter-spacing: 2px;
+  word-spacing: 2px;
+  margin-bottom: 200px;
+  margin-right: 200px;
+}
